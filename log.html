@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Login</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #000;
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .login-container {
+            width: 100%;
+            max-width: 450px;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .logo {
+            width: 45px;
+            margin-bottom: 35px;
+        }
+
+        h1 {
+            font-size: 32px;
+            margin-bottom: 35px;
+        }
+
+        .form {
+            text-align: left;
+        }
+
+        label {
+            display: block;
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        input {
+            width: 100%;
+            height: 48px;
+            padding: 0 15px;
+            border: 1px solid #727272;
+            border-radius: 4px;
+            background-color: #121212;
+            color: white;
+            font-size: 16px;
+            outline: none;
+            margin-bottom: 20px;
+        }
+
+        input:focus {
+            border: 2px solid white;
+        }
+
+        .login-btn {
+            width: 100%;
+            height: 48px;
+            border: none;
+            border-radius: 25px;
+            background-color: #1ed760;
+            color: #000;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .login-btn:hover {
+            background-color: #1fdf64;
+            transform: scale(1.02);
+        }
+
+        .forgot {
+            display: block;
+            margin: 25px 0;
+            color: white;
+            text-align: center;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .forgot:hover {
+            color: #1ed760;
+        }
+
+        .divider {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin: 25px 0;
+            color: #b3b3b3;
+            font-size: 13px;
+        }
+
+        .divider::before,
+        .divider::after {
+            content: "";
+            height: 1px;
+            background-color: #333;
+            flex: 1;
+        }
+
+        .signup {
+            color: #b3b3b3;
+            font-size: 14px;
+        }
+
+        .signup a {
+            color: white;
+            font-weight: bold;
+            margin-left: 5px;
+        }
+
+        .signup a:hover {
+            color: #1ed760;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <!-- Spotify Logo -->
+        <svg class="logo" viewBox="0 0 24 24" fill="#1ed760">
+            <path d="M12 1.8A10.2 10.2 0 1 0 12 22.2 10.2 10.2 0 0 0 12 1.8Zm4.67 14.7c-.19 0-.31-.06-.49-.17-2.87-1.75-6.37-2.14-10.57-1.17-.25.06-.56-.12-.62-.37-.06-.31.12-.56.37-.62 4.58-1.05 8.51-.62 11.65 1.3.25.12.31.49.19.74-.12.19-.31.29-.53.29Zm1.3-2.93c-.25 0-.37-.12-.56-.19-2.93-1.8-7.33-2.31-10.77-1.24-.31.06-.68-.12-.74-.43-.06-.31.12-.68.43-.74 3.93-1.18 8.82-.68 12.12 1.36.31.19.37.56.19.87-.12.25-.37.37-.67.37Zm.12-3.06C14.6 8.58 8.4 8.2 5.16 9.2c-.37.12-.81-.12-.93-.49-.12-.37.12-.81.49-.93 3.74-1.12 8.57-.68 11.81 1.24.37.19.49.68.25 1.05-.12.25-.43.43-.68.43Z"/>
+        </svg>
+
+        <h1>Log in to Spotify</h1>
+
+        <form class="form">
+
+            <label for="email">Email or username</label>
+            <input
+                type="text"
+                id="email"
+                placeholder="Email or username"
+            >
+
+            <label for="password">Password</label>
+            <input
+                type="password"
+                id="password"
+                placeholder="Password"
+            >
+
+            <a href="index.html">
+                <button type="submit" class="login-btn">
+                    Log In
+                </button>
+            </a>
+
+        </form>
+
+        <a href="#" class="forgot">Forgot your password?</a>
+
+        <div class="divider">
+            OR
+        </div>
+
+        <p class="signup">
+            Don't have an account?
+            <a href="#">Sign up for Spotify</a>
+        </p>
+
+    </div>
+
+</body>
+</html>
